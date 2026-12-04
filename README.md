@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/35880724/README.md)
-# Excel-s-Controller-Overlay-App
+# Excels-Controller-Overlay-App
 All Encompassing Controller Viewer which has over 90 skins 
 # Excel's Controller Overlay App — V1.1 Launch Version
 
