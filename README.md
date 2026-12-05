@@ -201,3 +201,10 @@ Launch Controller Overlay.bat  one-click launcher
 - Engine approach (Gamepad API polling, template skins, OBS URL configuration) inspired by the MIT-licensed [e7d/gamepad-viewer](https://github.com/e7d/gamepad-viewer) and [gamepadviewer.com](https://gamepadviewer.com/).
 - Button, stick and trigger placement for the Xbox One/Series, Xbox 360, PS3, PS4, DualSense, GameCube, NES, N64 and fight stick skins follows the real-controller geometry used by gamepadviewer.com and e7d/gamepad-viewer. The other skins are laid out from the real hardware.
 - All controller drawings in this app are original vector art. Brand and console names identify which controller each skin represents. This is a fan-made app and is not affiliated with Microsoft, Sony, Nintendo, Sega or 8BitDo.
+
+<img width="1920" height="1080" alt="06-Multiple-controllers" src="https://github.com/user-attachments/assets/8cf6ca8b-1824-480b-9f04-afc5c6c0c120" />
+<img width="1920" height="1080" alt="07-Densha-de-GO-and-dance-mat" src="https://github.com/user-attachments/assets/0e3e5a1a-6498-4612-b322-4e3996bd7b31" />
+<img width="2400" height="7422" alt="00-Skins-showcase-V1 1" src="https://github.com/user-attachments/assets/db009555-f052-4bab-8968-107f8c5677ba" />
+<img width="1920" height="1080" alt="01-PS5-RGB-glow" src="https://github.com/user-attachments/assets/990e3368-21c8-4291-b51d-6b5b14ea1015" />
+<img width="1920" height="1080" alt="04-Fight-stick-plus-keyboard-mouse" src="https://github.com/user-attachments/assets/1b3e063c-7f3e-4e56-8dfa-a30568f88517" />
+<img width="1920" height="1080" alt="05-Racing-wheel-turning" src="https://github.com/user-attachments/assets/c3734a02-bcc1-403b-9490-1bb549e95cd6" />
