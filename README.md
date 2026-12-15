@@ -1,8 +1,8 @@
 # EXCEL'S CONTROLLER OVERLAY APP
 
-## All Encompassing Controller Viewer With Over 90 Skins
+## All Encompassing Controller Viewer With Over 100 Skins
 
-**EXCEL'S CONTROLLER OVERLAY APP · V1.1 LAUNCH VERSION**
+**EXCEL'S CONTROLLER OVERLAY APP · V1.2 UPDATE**
 
 A standalone input display for streams. Plug in a pad, fight stick, hit box or retro USB controller, and every
 press, stick movement and trigger pull shows on screen live. Capture it in OBS (or any streaming software) with a
@@ -15,9 +15,9 @@ transparent or chroma-key background. **Runs 100% offline:** no internet, no ser
 
 ## Contents
 
-1. [What's new in V1.1](#1-whats-new-in-v11)
+1. [What's new in V1.2](#1-whats-new-in-v12)
 2. [How to run it](#2-how-to-run-it)
-3. [Built-in skins (94)](#3-built-in-skins-94)
+3. [Built-in skins (104)](#3-built-in-skins-104)
 4. [Features](#4-features)
 5. [Using it in OBS](#5-using-it-in-obs)
 6. [Works in the background (unfocused)](#6-works-in-the-background-unfocused)
@@ -30,7 +30,24 @@ transparent or chroma-key background. **Runs 100% offline:** no internet, no ser
 
 ---
 
-## 1. What's new in V1.1
+## 1. What's new in V1.2
+
+- **Animated edge lights:** light effects that run around each controller's outline, styled after animated stream
+  frames. Modes: pulse, chase, twin chase, rainbow chase, **data packets** (a steady double circuit line with dotted
+  packets racing along it) and **neon comet** (a constant neon line with a bright comet and a long fading tail).
+  Speed, thickness, brightness and colour are adjustable, or the lights can follow the press colour. New **Frame
+  lights** preset.
+- **10 new skins (104 in total):** Turtle Beach Recon (black / white, with the Turtle Beach emblem), 8BitDo
+  Ultimate 2 (black / white / purple, with RGB stick rings), 8BitDo Ultimate 2C (lilac / mint / black, shown
+  without the dock) and the Qixiong PS4-style pad (black with blue trim / blue).
+- **DualSense corrected:** the black centre now matches the real pad, running from under the touchpad around the
+  sticks and down the inner grips. The white DualSense has white d-pad and face buttons, and the mute button is
+  now grey.
+- Full recheck of every skin and every app function.
+
+![Animated edge lights](previews/08-Animated-edge-lights.png)
+
+### V1.1 (launch version)
 
 - **94 controller skins.** New this version: Steam Controller, 8BitDo Ultimate 3C+ / 64 / GC / Pro 3, GameSir G7
   Pro, ROG Raikiri II, Logitech RumblePad 2, Brawler64, HORI Fighting Stick Mini and α (Tekken 8 colours),
@@ -61,15 +78,17 @@ No install and no internet needed. Your settings save automatically.
 
 ![The app and the skin picker](previews/02-App-and-skin-picker.png)
 
-## 3. Built-in skins (94)
+## 3. Built-in skins (104)
 
 | Brand | Skins |
 |---|---|
 | Microsoft | Xbox Series X\|S (Carbon Black / Robot White), Xbox Elite Series 2, Xbox One (black / white), Xbox 360 (white / black), Original Xbox "Duke", Original Xbox Controller S |
 | Sony | PlayStation (original digital), PS1 DualShock (grey / Island Blue), PS2 DualShock 2 (black / Satin Silver / Ocean Blue clear), PS3 DualShock 3 (black / Metallic Blue / Classic White / Deep Red), PS4 DualShock 4 (black / Magma Red / Glacier White / Wave Blue / Midnight Blue), PS5 DualSense (white / Midnight Black / Cosmic Red / Starlight Blue / Volcanic Red), DualSense Edge |
 | Nintendo | Switch 2 Pro, Switch Pro, Switch (Joy-Con grip), Wii U GamePad, Wii U Pro, Wii Classic Controller Pro, Wii Remote, GameCube, N64, SNES / Super Famicom (PAL/JP), SNES (US), NES, Famicom, Game Boy, Game Boy Advance |
-| 8BitDo | Pro 2, **Pro 3 (G Classic)**, SN30 Pro, M30, **Ultimate 3C+ (Frost White / Avocado Green / Stealth Black)**, **8BitDo 64 (White / Grey)**, **GC Bluetooth (Purple)**, Arcade Stick |
+| 8BitDo | Pro 2, **Pro 3 (G Classic)**, SN30 Pro, M30, **Ultimate 3C+ (Frost White / Avocado Green / Stealth Black)**, **8BitDo 64 (White / Grey)**, GC Bluetooth (Purple), **Ultimate 2 (Black / White / Purple)**, **Ultimate 2C (Lilac / Mint / Black)**, Arcade Stick |
 | GameSir | G7 SE, **G7 Pro (Ocean Breeze / Sunset BLVD)** |
+| Turtle Beach | **Recon (black / white)** |
+| Qixiong | **PS4-style pad (black with blue trim / blue)** |
 | Valve | Steam Controller (black / white) |
 | ASUS ROG | Raikiri II Pro (black / white), Raikiri II (Xbox) |
 | Logitech | Cordless RumblePad 2 |
@@ -84,7 +103,7 @@ No install and no internet needed. Your settings save automatically.
 <details>
 <summary><b>See every skin (showcase image)</b></summary>
 
-![All skins](previews/00-Skins-showcase-V1.1.png)
+![All skins](previews/00-Skins-showcase-V1.2.png)
 
 </details>
 
@@ -93,6 +112,9 @@ No install and no internet needed. Your settings save automatically.
   and Switch Online), Z is the left trigger.
 - **8BitDo pads in general:** the mode you start the pad in (X-input, D-input, Switch, macOS) changes the button
   numbers the browser sees. X-input mode maps perfectly with no setup; for other modes use *Button mapping*.
+- **Turtle Beach Recon, 8BitDo Ultimate 2 / 2C:** standard Xbox layout. The Recon's top-panel audio buttons and
+  the extra back buttons aren't reported to browsers, so they're drawn but don't light up.
+- **Qixiong PS4-style pad:** standard PlayStation layout, works like a DualShock 4.
 - **GameSir G7 Pro, Ultimate 3C+, Raikiri II:** standard Xbox layout; extra back paddles are not reported to
   browsers unless you assign them to a normal button in the pad's own software.
 - **Wheels / Densha de GO! / dance mats:** these report levers and pedals differently between models and adapters.
@@ -154,6 +176,8 @@ Xbox/XInput pads auto-use*.
 - **Constant RGB glow:** always-on LED rings around the sticks, d-pad and face buttons, plus an optional edge light
   strip, like RGB controllers (e.g. PowerA Advantage). Strength slider included, and it works with every colour
   mode.
+- **Animated edge lights:** Settings → Press effects & glow → *Animated edge lights*. Pulse, chase, twin chase, rainbow,
+  data packets or neon comet around the pad's outline, with speed, thickness, brightness and colour controls.
 - **Look:** size, opacity, body colour, hide the body (buttons only), stick values, stick direction lines, deadzone
   and travel.
 - **Backgrounds:** a one-click **BG bar** at the top of the stage: Transparent, Chroma green, Chroma blue, Chroma
@@ -307,12 +331,13 @@ js/traced.js                   outlines traced from reference artwork
 js/photo.js, js/photo2.js      outlines traced from reference photos
 js/skinkit.js                  shoulder/trigger band geometry
 js/skins2.js                   accuracy-overhaul skins and new brands
-js/logos.js                    supplied logo artwork (PS mark, classic PS logo, Xbox / 360 / original Xbox), embedded for offline use
+js/logos.js                    supplied logo artwork (PS mark, classic PS logo, Xbox / 360 / original Xbox, Turtle Beach), embedded for offline use
 js/ps_traced.js                PS1-PS4 outlines and control positions (retraced)
 js/new_traced.js               outlines traced from photos for the new controllers
 js/new_skins.js                new controllers (Steam, Brawler64, RumblePad 2, Raikiri II, Ferrari wheel, dance mat, Densha de GO!)
 js/new_skins2.js               HORI Fighting Stick Mini, α Tekken 8 colours, Ferrari 458 Spider wheel
 js/new_skins3.js               8BitDo Ultimate 3C+, 8BitDo 64, 8BitDo GC, Pro 3, GameSir G7 Pro
+js/new_skins4.js               Turtle Beach Recon, 8BitDo Ultimate 2 / 2C, Qixiong PS4-style pad
 js/kbm.js                      keyboard & mouse panel
 js/ps_skins.js                 PS1-PS4 skins built from that data
 img/ada.png                    Ada Ayaya logo (also embedded in the single HTML)
@@ -333,4 +358,4 @@ Launch Controller Overlay.bat  one-click launcher
   and fight stick skins follows the real-controller geometry used by gamepadviewer.com and e7d/gamepad-viewer. The
   other skins are laid out from the real hardware.
 - All controller drawings in this app are original vector art. Brand and console names identify which controller
-  each skin represents. This is a fan-made app and is not affiliated with Microsoft, Sony, Nintendo, Sega or 8BitDo.
+  each skin represents. This is a fan-made app and is not affiliated with Microsoft, Sony, Nintendo, Sega, 8BitDo, Turtle Beach or Qixiong.
