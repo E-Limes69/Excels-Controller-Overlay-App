@@ -44,7 +44,8 @@ controllers and more. **Runs 100% offline:** no internet, no server, nothing to 
   glowing ring around the stick.
 - **Mad Catz T.E.2 (PS3 / PS4) rebuilt** from a product shot. It has blue side pillars, a gear burst behind the ball,
   hatching behind the buttons, blue bands and the T.E.2 logo.
-- **New: Mad Catz TES+** in three versions: **Street Fighter edition** (gold skull and swirls on black), **carbon**
+- **New: Mad Catz TES+** in three versions: **Street Fighter V edition** (the gold skull, swirls, T.E.S+ and Street
+  Fighter V marks traced from Mad Catz's product shot), **carbon**
   (carbon-fibre panel, red ball top) and **transparent** (smoked clear shell showing the PCB, wiring and joystick
   mount, with clear buttons).
 - **108 skins in total.**
@@ -120,7 +121,7 @@ No install and no internet needed. Your settings save automatically.
 | Retro Fighters | Brawler64 (grey / black) |
 | Sega | Mega Drive / Genesis 3- and 6-button, Master System, Saturn (black / Japanese grey), Dreamcast |
 | Atari / NEC / SNK | 2600 joystick, Jaguar, TurboGrafx-16 / PC Engine, Neo Geo AES stick |
-| Arcade & leverless | HORI Fighting Stick α (original black / silver art / Tekken 8 edition), HORI Fighting Stick Mini (white / black), Mad Catz T.E.2 (PS3 / PS4), **Mad Catz TES+ (Street Fighter edition / carbon / transparent)**, Victrix Pro FS, Qanba Obsidian 2, 8BitDo Arcade Stick, Razer Kitsune, generic Vewlix stick, Hit Box |
+| Arcade & leverless | HORI Fighting Stick α (original black / silver art / Tekken 8 edition), HORI Fighting Stick Mini (white / black), Mad Catz T.E.2 (PS3 / PS4), **Mad Catz TES+ (Street Fighter V edition / carbon / transparent)**, Victrix Pro FS, Qanba Obsidian 2, 8BitDo Arcade Stick, Razer Kitsune, generic Vewlix stick, Hit Box |
 | Wheels | Thrustmaster Ferrari formula wheel, Thrustmaster Ferrari 458 Spider (both turn with steering and show pedal meters) |
 | Train & rhythm | Densha de GO! one-handle (Zuiki), Densha de GO! two-handle (Takara/Taito), dance mat (DDR style) |
 | Generic | Generic / XInput pad, Retro USB pad |
