@@ -1,12 +1,13 @@
 # EXCEL'S CONTROLLER OVERLAY APP
 
-## All Encompassing Controller Viewer With Over 100 Skins
+## All Encompassing Controller Viewer: Over 100 Assorted Controller Skins!
 
 **EXCEL'S CONTROLLER OVERLAY APP · V1.2 UPDATE**
 
 A standalone input display for streams. Plug in a pad, fight stick, hit box or retro USB controller, and every
 press, stick movement and trigger pull shows on screen live. Capture it in OBS (or any streaming software) with a
-transparent or chroma-key background. **Runs 100% offline:** no internet, no server, nothing to install.
+transparent or chroma-key background. **Over 100 assorted controller skins!** Pads, fight sticks, wheels, retro
+controllers and more. **Runs 100% offline:** no internet, no server, nothing to install.
 **Vibecoded By E.Limes.**
 
 ![PS5 DualSense with RGB glow](previews/01-PS5-RGB-glow.png)
@@ -40,6 +41,9 @@ transparent or chroma-key background. **Runs 100% offline:** no internet, no ser
 - **10 new skins (104 in total):** Turtle Beach Recon (black / white, with the Turtle Beach emblem), 8BitDo
   Ultimate 2 (black / white / purple, with RGB stick rings), 8BitDo Ultimate 2C (lilac / mint / black, shown
   without the dock) and the Qixiong PS4-style pad (black with blue trim / blue).
+- **Turtle Beach Recon fixes:** both textured grip panels on each handle are now fully filled like the real pad,
+  "RECON" sits on its raised plate, and in *Button's own colour* mode B now lights red instead of turning black
+  (this also fixes pressed colours on every pad with coloured letters on dark buttons).
 - **DualSense corrected:** the black centre now matches the real pad, running from under the touchpad around the
   sticks and down the inner grips. The white DualSense has white d-pad and face buttons, and the mute button is
   now grey.
