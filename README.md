@@ -2,7 +2,7 @@
 
 ## All Encompassing Controller Viewer: Over 100 Assorted Controller Skins!
 
-**EXCEL'S CONTROLLER OVERLAY APP · V1.2 UPDATE**
+**EXCEL'S CONTROLLER OVERLAY APP · V1.3 STICK FIX**
 
 A standalone input display for streams. Plug in a pad, fight stick, hit box or retro USB controller, and every
 press, stick movement and trigger pull shows on screen live. Capture it in OBS (or any streaming software) with a
@@ -16,9 +16,9 @@ controllers and more. **Runs 100% offline:** no internet, no server, nothing to 
 
 ## Contents
 
-1. [What's new in V1.2](#1-whats-new-in-v12)
+1. [What's new in V1.3](#1-whats-new-in-v13-stick-fix)
 2. [How to run it](#2-how-to-run-it)
-3. [Built-in skins (104)](#3-built-in-skins-104)
+3. [Built-in skins (108)](#3-built-in-skins-108)
 4. [Features](#4-features)
 5. [Using it in OBS](#5-using-it-in-obs)
 6. [Works in the background (unfocused)](#6-works-in-the-background-unfocused)
@@ -31,7 +31,28 @@ controllers and more. **Runs 100% offline:** no internet, no server, nothing to 
 
 ---
 
-## 1. What's new in V1.2
+## 1. What's new in V1.3 (Stick Fix)
+
+- **Rounded dust caps:** every fight stick and arcade stick now has a round dust cap like the real hardware, instead of
+  an octagon.
+- **Leverless fix:** the Hit Box / Leverless buttons now sit fully inside the case. Before, the right-hand buttons
+  crept off the edge.
+- **HORI Fighting Stick α (Tekken 8 edition) rebuilt** from HORI's product shot. It has a navy body, distressed white
+  "TEKKEN 8" side bands, pink-to-crimson storm art with the red emblem behind the buttons, the top control strip, a
+  separate Options well, and plain black buttons with printed labels.
+- **New: HORI Fighting Stick α (original black)**, the standard SPF-013 model with its blue streak art and the
+  glowing ring around the stick.
+- **Mad Catz T.E.2 (PS3 / PS4) rebuilt** from a product shot. It has blue side pillars, a gear burst behind the ball,
+  hatching behind the buttons, blue bands and the T.E.2 logo.
+- **New: Mad Catz TES+** in three versions: **Street Fighter edition** (gold skull and swirls on black), **carbon**
+  (carbon-fibre panel, red ball top) and **transparent** (smoked clear shell showing the PCB, wiring and joystick
+  mount, with clear buttons).
+- **108 skins in total.**
+
+![V1.3 fight sticks](previews/09-Fight-sticks-V1.3.png)
+
+### V1.2 Update
+
 
 - **Animated edge lights:** light effects that run around each controller's outline, styled after animated stream
   frames. Modes: pulse, chase, twin chase, rainbow chase, **data packets** (a steady double circuit line with dotted
@@ -82,7 +103,7 @@ No install and no internet needed. Your settings save automatically.
 
 ![The app and the skin picker](previews/02-App-and-skin-picker.png)
 
-## 3. Built-in skins (104)
+## 3. Built-in skins (108)
 
 | Brand | Skins |
 |---|---|
@@ -99,7 +120,7 @@ No install and no internet needed. Your settings save automatically.
 | Retro Fighters | Brawler64 (grey / black) |
 | Sega | Mega Drive / Genesis 3- and 6-button, Master System, Saturn (black / Japanese grey), Dreamcast |
 | Atari / NEC / SNK | 2600 joystick, Jaguar, TurboGrafx-16 / PC Engine, Neo Geo AES stick |
-| Arcade & leverless | HORI Fighting Stick α, HORI Fighting Stick α (Tekken 8 edition colours), HORI Fighting Stick Mini (white / black), Mad Catz TE2, Victrix Pro FS, Qanba Obsidian 2, 8BitDo Arcade Stick, Razer Kitsune, generic Vewlix stick, Hit Box |
+| Arcade & leverless | HORI Fighting Stick α (original black / silver art / Tekken 8 edition), HORI Fighting Stick Mini (white / black), Mad Catz T.E.2 (PS3 / PS4), **Mad Catz TES+ (Street Fighter edition / carbon / transparent)**, Victrix Pro FS, Qanba Obsidian 2, 8BitDo Arcade Stick, Razer Kitsune, generic Vewlix stick, Hit Box |
 | Wheels | Thrustmaster Ferrari formula wheel, Thrustmaster Ferrari 458 Spider (both turn with steering and show pedal meters) |
 | Train & rhythm | Densha de GO! one-handle (Zuiki), Densha de GO! two-handle (Takara/Taito), dance mat (DDR style) |
 | Generic | Generic / XInput pad, Retro USB pad |
@@ -107,7 +128,7 @@ No install and no internet needed. Your settings save automatically.
 <details>
 <summary><b>See every skin (showcase image)</b></summary>
 
-![All skins](previews/00-Skins-showcase-V1.2.png)
+![All skins](previews/00-Skins-showcase-V1.3.png)
 
 </details>
 
@@ -342,6 +363,7 @@ js/new_skins.js                new controllers (Steam, Brawler64, RumblePad 2, R
 js/new_skins2.js               HORI Fighting Stick Mini, α Tekken 8 colours, Ferrari 458 Spider wheel
 js/new_skins3.js               8BitDo Ultimate 3C+, 8BitDo 64, 8BitDo GC, Pro 3, GameSir G7 Pro
 js/new_skins4.js               Turtle Beach Recon, 8BitDo Ultimate 2 / 2C, Qixiong PS4-style pad
+js/new_skins5.js               HORI Fighting Stick α (original + Tekken 8), Mad Catz T.E.2 and TES+
 js/kbm.js                      keyboard & mouse panel
 js/ps_skins.js                 PS1-PS4 skins built from that data
 img/ada.png                    Ada Ayaya logo (also embedded in the single HTML)
